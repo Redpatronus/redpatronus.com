@@ -43,10 +43,10 @@ export const pages = [
       "Red Patronus | Cybersécurité et DORA à Bratislava",
     ),
     description: L(
-      "Bratislava firm for penetration testing, red teaming, cloud security, and DORA consulting. Black Friday pentest offer: €1,000 excl. VAT, order by 12 December 2026.",
-      "Bratislavská firma pre penetračné testy, red team, cloudovú bezpečnosť a poradenstvo k DORA. Pentest k Black Friday: 1 000 € bez DPH pri objednávke do 12. decembra 2026.",
-      "Firma in Bratislava für Penetrationstests, Red Teaming, Cloud-Sicherheit und DORA-Beratung. Black-Friday-Pentest: 1.000 € zzgl. MwSt. bei Bestellung bis 12. Dezember 2026.",
-      "Société à Bratislava : tests d'intrusion, red team, sécurité cloud et conseil DORA. Pentest Black Friday : 1 000 € HT pour toute commande avant le 12 décembre 2026.",
+      "Bratislava firm for penetration testing, red teaming, cloud security, and DORA consulting.",
+      "Bratislavská firma pre penetračné testy, red team, cloudovú bezpečnosť a poradenstvo k DORA.",
+      "Firma in Bratislava für Penetrationstests, Red Teaming, Cloud-Sicherheit und DORA-Beratung.",
+      "Société à Bratislava : tests d'intrusion, red team, sécurité cloud et conseil DORA.",
     ),
     keywords: L(
       "Red Patronus, DORA compliance, penetration testing Bratislava, red team, cloud security, cybersecurity Slovakia",
@@ -55,10 +55,10 @@ export const pages = [
       "Red Patronus, DORA, test d'intrusion Bratislava, red team, sécurité cloud",
     ),
     summary: L(
-      "Red Patronus is a cybersecurity company in Bratislava, Slovakia, founded in 2005. It runs penetration tests and red team operations, provides defensive monitoring, secures AWS, Azure and Google Cloud, and advises enterprises and financial organisations on DORA. Limited-time special offer: an automated pentest for €1,000 excluding VAT, for orders placed by 12 December 2026.",
-      "Red Patronus je spoločnosť pre kybernetickú bezpečnosť v Bratislave, založená v roku 2005. Robí penetračné testy a red team operácie, defenzívny monitoring, zabezpečuje AWS, Azure a Google Cloud a radí podnikom a finančným organizáciám pri súlade s DORA. Časovo obmedzená špeciálna ponuka: automatizovaný pentest za 1 000 € bez DPH pri objednávke do 12. decembra 2026.",
-      "Red Patronus ist ein 2005 gegründetes Cybersicherheitsunternehmen in Bratislava, Slowakei. Wir führen Penetrationstests und Red-Team-Einsätze durch, überwachen Systeme defensiv, sichern AWS, Azure und Google Cloud und beraten Unternehmen und Finanzorganisationen zu DORA. Befristetes Sonderangebot: ein automatisierter Pentest für 1.000 € zzgl. MwSt. bei Bestellung bis 12. Dezember 2026.",
-      "Red Patronus est une société de cybersécurité fondée en 2005 à Bratislava, en Slovaquie. Nous réalisons des tests d'intrusion et des opérations de red team, assurons une surveillance défensive, sécurisons AWS, Azure et Google Cloud et conseillons entreprises et organisations financières sur DORA. Offre spéciale à durée limitée : un pentest automatisé à 1 000 € HT pour toute commande passée avant le 12 décembre 2026.",
+      "Red Patronus is a cybersecurity company in Bratislava, Slovakia, founded in 2005. It runs penetration tests and red team operations, provides defensive monitoring, secures AWS, Azure and Google Cloud, and advises enterprises and financial organisations on DORA.",
+      "Red Patronus je spoločnosť pre kybernetickú bezpečnosť v Bratislave, založená v roku 2005. Robí penetračné testy a red team operácie, defenzívny monitoring, zabezpečuje AWS, Azure a Google Cloud a radí podnikom a finančným organizáciám pri súlade s DORA.",
+      "Red Patronus ist ein 2005 gegründetes Cybersicherheitsunternehmen in Bratislava, Slowakei. Wir führen Penetrationstests und Red-Team-Einsätze durch, überwachen Systeme defensiv, sichern AWS, Azure und Google Cloud und beraten Unternehmen und Finanzorganisationen zu DORA.",
+      "Red Patronus est une société de cybersécurité fondée en 2005 à Bratislava, en Slovaquie. Nous réalisons des tests d'intrusion et des opérations de red team, assurons une surveillance défensive, sécurisons AWS, Azure et Google Cloud et conseillons entreprises et organisations financières sur DORA.",
     ),
     faqs: {
       en: [
@@ -68,7 +68,7 @@ export const pages = [
         },
         {
           q: "How much does a Red Patronus penetration test cost?",
-          a: "Our Black Friday limited-time special offer is €1,000 excluding VAT for an automated, unauthenticated pentest of a web application or external infrastructure, for orders placed by 12 December 2026. Testing is aligned with OWASP Top 10 and PTES. You get an executive summary, a technical report with proof of concept, and risk-prioritized remediation guidance. Add-ons: delivery within 24 hours (+€1,000) and authenticated testing (+€1,000). If we find no vulnerability, next year's pentest is free.",
+          a: "The price depends on the scope of the test. Contact us at info@redpatronus.com or +41 43 588 07 94 for a quote. We respond within 24 hours.",
         },
         {
           q: "How can I contact Red Patronus?",
@@ -86,7 +86,7 @@ export const pages = [
         },
         {
           q: "Koľko stojí penetračný test od Red Patronus?",
-          a: "Naša časovo obmedzená špeciálna ponuka k Black Friday: 1 000 € bez DPH za automatizovaný neautentifikovaný pentest webovej aplikácie alebo externej infraštruktúry pri objednávke do 12. decembra 2026. Testujeme podľa OWASP Top 10 a PTES. Dostanete manažérske zhrnutie, technickú správu s proof of concept a odporúčania na nápravu zoradené podľa rizika. Doplnky: dodanie do 24 hodín (+1 000 €) a autentifikované testovanie (+1 000 €). Ak nenájdeme žiadnu zraniteľnosť, pentest v budúcom roku máte zdarma.",
+          a: "Cena závisí od rozsahu testu. Pre cenovú ponuku nám napíšte na info@redpatronus.com alebo volajte +41 43 588 07 94. Odpovieme do 24 hodín.",
         },
         {
           q: "Ako kontaktovať Red Patronus?",
@@ -104,7 +104,7 @@ export const pages = [
         },
         {
           q: "Was kostet ein Penetrationstest von Red Patronus?",
-          a: "Unser befristetes Black-Friday-Sonderangebot: 1.000 € zzgl. MwSt. für einen automatisierten, nicht authentifizierten Pentest einer Webanwendung oder externen Infrastruktur bei Bestellung bis 12. Dezember 2026. Wir testen nach OWASP Top 10 und PTES. Sie erhalten eine Management-Zusammenfassung, einen technischen Bericht mit Proof of Concept und nach Risiko priorisierte Behebungshinweise. Zusatzoptionen: Lieferung innerhalb von 24 Stunden (+1.000 €) und authentifizierte Tests (+1.000 €). Finden wir keine Schwachstelle, ist der Pentest im nächsten Jahr kostenlos.",
+          a: "Der Preis hängt vom Umfang des Tests ab. Für ein Angebot schreiben Sie an info@redpatronus.com oder rufen Sie +41 43 588 07 94 an. Wir antworten innerhalb von 24 Stunden.",
         },
         {
           q: "Wie erreiche ich Red Patronus?",
@@ -122,7 +122,7 @@ export const pages = [
         },
         {
           q: "Combien coûte un test d'intrusion Red Patronus ?",
-          a: "Notre offre spéciale à durée limitée du Black Friday : 1 000 € HT pour un pentest automatisé et non authentifié d'une application web ou d'une infrastructure externe, pour toute commande passée avant le 12 décembre 2026. Les tests suivent l'OWASP Top 10 et PTES. Vous recevez une synthèse de direction, un rapport technique avec preuve de concept et des recommandations priorisées par le risque. Options : livraison sous 24 heures (+1 000 €) et tests authentifiés (+1 000 €). Si nous ne trouvons aucune vulnérabilité, le pentest de l'année suivante est offert.",
+          a: "Le prix dépend du périmètre du test. Pour un devis, écrivez à info@redpatronus.com ou appelez le +41 43 588 07 94. Nous répondons sous 24 heures.",
         },
         {
           q: "Comment contacter Red Patronus ?",
@@ -252,10 +252,10 @@ export const pages = [
     serviceName: "Penetration testing",
     title: "Penetration Testing Services | Red Patronus",
     description:
-      "Web, network, mobile, and API penetration testing by Red Patronus. Black Friday offer: €1,000 excl. VAT for orders placed by 12 December 2026.",
+      "Web, network, mobile, and API penetration testing by Red Patronus, aligned with OWASP Top 10 and PTES, with a retest and proof of concept report.",
     keywords: "penetration testing, OWASP, PTES, web application pentest, API security testing, Red Patronus",
     summary:
-      "Red Patronus tests web applications, internal and external networks, iOS and Android apps, and REST, GraphQL, and SOAP APIs. Each test runs from reconnaissance and enumeration through controlled exploitation and post-exploitation to reporting. Limited-time special offer: an automated web application or external infrastructure pentest for €1,000 excluding VAT, for orders placed by 12 December 2026.",
+      "Red Patronus tests web applications, internal and external networks, iOS and Android apps, and REST, GraphQL, and SOAP APIs. Each test runs from reconnaissance and enumeration through controlled exploitation and post-exploitation to reporting.",
     faqs: [
       {
         q: "What does a Red Patronus penetration test cover?",
@@ -263,15 +263,15 @@ export const pages = [
       },
       {
         q: "What method does Red Patronus follow?",
-        a: "Five phases: reconnaissance, enumeration, exploitation, post-exploitation, and reporting. The Black Friday pentest is aligned with OWASP Top 10 and PTES.",
+        a: "Five phases: reconnaissance, enumeration, exploitation, post-exploitation, and reporting. Testing is aligned with OWASP Top 10 and PTES.",
       },
       {
         q: "What do you receive after a Red Patronus penetration test?",
         a: "An executive summary, technical findings with proof of concept, a risk-prioritized vulnerability list, remediation guidance, a retest to verify fixes, and an attestation letter for compliance.",
       },
       {
-        q: "How much does the Black Friday pentest cost?",
-        a: "€1,000 excluding VAT for an automated, unauthenticated test of a web application or external infrastructure, for orders placed by 12 December 2026. Delivery within 24 hours and authenticated testing are add-ons at +€1,000 each. If we find no vulnerability, next year's pentest is free.",
+        q: "How much does a Red Patronus penetration test cost?",
+        a: "The price depends on the scope: targets, authenticated or unauthenticated testing, and timeline. Contact us at info@redpatronus.com or +41 43 588 07 94 for a quote. We respond within 24 hours.",
       },
     ],
     related: ["/services/offensive", "/services/red-team", "/services/phishing", "/contact"],

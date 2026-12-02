@@ -59,8 +59,7 @@ for (const page of pages) {
     fail("legal identifiers mismatch");
   }
   if (!org.sameAs?.includes("https://x.com/Redpatronus")) fail("X profile missing from sameAs");
-  const offer = org.makesOffer;
-  if (!String(offer?.name || "").includes("Limited-time special offer")) fail("pentest offer is not labelled as a special offer");
+  if (org.makesOffer) fail("expired pentest offer is still in structured data");
   if (serialized.includes("Lenardova") || serialized.includes("15+")) fail(`${page.path} still cites a removed address or headline statistic`);
   if (!ld["@graph"].some((node) => node["@type"] === "WebSite")) fail("missing WebSite");
   if (!ld["@graph"].some((node) => node["@type"] === "BreadcrumbList")) fail(`${page.path} missing breadcrumbs`);

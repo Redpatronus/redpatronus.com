@@ -133,30 +133,6 @@ function postalAddress(address) {
   };
 }
 
-export function pentestOffer() {
-  return {
-    "@type": "Offer",
-    "@id": `${SITE.url}/#pentest-offer`,
-    name: "Limited-time special offer: automated penetration test",
-    description:
-      "Black Friday offer: automated, unauthenticated penetration test of a web application or external infrastructure for €1,000 excluding VAT (regular price €3,000). Valid for orders placed by 12 December 2026. Testing follows OWASP Top 10 and PTES. Includes an executive summary, a technical report with proof of concept, and risk-prioritized remediation guidance. Add-ons: delivery within 24 hours (+€1,000) and authenticated testing (+€1,000). If we find no vulnerability, next year's pentest is free.",
-    category: "Limited-time special offer",
-    price: "1000",
-    priceCurrency: "EUR",
-    priceValidUntil: "2026-12-12",
-    url: `${SITE.url}/services/penetration-testing`,
-    seller: { "@id": ORG_ID },
-    priceSpecification: {
-      "@type": "UnitPriceSpecification",
-      price: "1000",
-      priceCurrency: "EUR",
-      valueAddedTaxIncluded: false,
-      validThrough: "2026-12-12",
-      description: "Black Friday price excluding VAT, valid for orders placed by 12 December 2026.",
-    },
-  };
-}
-
 function organizationNode() {
   const servicePages = pages.filter((page) => page.schema === "Service");
   return {
@@ -209,7 +185,6 @@ function organizationNode() {
       availableLanguage: ["English", "Slovak", "German", "French"],
       areaServed: "Europe",
     },
-    makesOffer: pentestOffer(),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Red Patronus cybersecurity services",
@@ -269,9 +244,6 @@ function serviceNode(page, lang, url) {
     areaServed: { "@type": "Place", name: "Europe" },
     brand: { "@type": "Brand", name: SITE.name },
   };
-  if (page.path === "/services/penetration-testing") {
-    node.offers = pentestOffer();
-  }
   return node;
 }
 
@@ -491,7 +463,7 @@ export function renderLlms() {
   lines.push(`# ${SITE.name}`);
   lines.push("");
   lines.push(
-    `> ${SITE.description} Black Friday offer: an automated penetration test for €1,000 excluding VAT (regular price €3,000), for orders placed by 12 December 2026.`,
+    `> ${SITE.description}`,
   );
   lines.push("");
   lines.push(
@@ -509,9 +481,6 @@ export function renderLlms() {
     `- Office: ${SITE.address.street}, ${SITE.address.postal} ${SITE.address.locality}, ${SITE.address.countryName}.`,
   );
   lines.push(`- Coordinates: ${SITE.geo.latitude}, ${SITE.geo.longitude}. Map: ${SITE.mapUrl}`);
-  lines.push(
-    "- Black Friday offer (limited time): automated, unauthenticated penetration test of a web application or external infrastructure, €1,000 excluding VAT instead of €3,000. Valid for orders placed by 12 December 2026. Testing follows OWASP Top 10 and PTES. Add-ons: delivery within 24 hours for +€1,000, authenticated testing for +€1,000. If we find no vulnerability, next year's pentest is free.",
-  );
   lines.push("- We respond within 24 hours.");
   lines.push(
     "- Standards: ISO 27001 (information security), DORA (EU Digital Operational Resilience Act), NIS2 (EU network and information security directive).",
