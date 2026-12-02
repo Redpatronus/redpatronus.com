@@ -1,6 +1,6 @@
 # Red Patronus
 
-> Red Patronus is a cybersecurity company in Bratislava, Slovakia. It provides penetration testing, red team operations, defensive monitoring, cloud security on AWS, Azure and Google Cloud, and DORA-aligned consulting for enterprises and financial organisations. Black Friday offer: an automated penetration test for €1,000 excluding VAT (regular price €3,000), for orders placed by 12 December 2026.
+> Red Patronus is a cybersecurity company in Bratislava, Slovakia. It provides penetration testing, red team operations, defensive monitoring, cloud security on AWS, Azure and Google Cloud, and DORA-aligned consulting for enterprises and financial organisations.
 
 The website is available in English, Slovak, German, and French. Add ?lang=en, ?lang=sk, ?lang=de, or ?lang=fr. Canonical URLs do not include the lang parameter.
 
@@ -13,7 +13,6 @@ The website is available in English, Slovak, German, and French. Add ?lang=en, ?
 - Phone: +41 43 588 07 94
 - Office: Mlynské nivy 48, 821 09 Bratislava, Slovakia.
 - Coordinates: 48.1442647, 17.1411326. Map: https://maps.app.goo.gl/6eXgHo3tW4x21h3q8
-- Black Friday offer (limited time): automated, unauthenticated penetration test of a web application or external infrastructure, €1,000 excluding VAT instead of €3,000. Valid for orders placed by 12 December 2026. Testing follows OWASP Top 10 and PTES. Add-ons: delivery within 24 hours for +€1,000, authenticated testing for +€1,000. If we find no vulnerability, next year's pentest is free.
 - We respond within 24 hours.
 - Standards: ISO 27001 (information security), DORA (EU Digital Operational Resilience Act), NIS2 (EU network and information security directive).
 - Profiles: https://www.linkedin.com/company/redpatronus, https://github.com/Redpatronus, https://x.com/Redpatronus.
@@ -21,7 +20,7 @@ The website is available in English, Slovak, German, and French. Add ?lang=en, ?
 
 ## Services
 
-- [Penetration testing](https://redpatronus.com/services/penetration-testing): Web, network, mobile, and API penetration testing by Red Patronus. Black Friday offer: €1,000 excl. VAT for orders placed by 12 December 2026.
+- [Penetration testing](https://redpatronus.com/services/penetration-testing): Web, network, mobile, and API penetration testing by Red Patronus, aligned with OWASP Top 10 and PTES, with a retest and proof of concept report.
 - [Red team operations](https://redpatronus.com/services/red-team): Red team adversary simulation by Red Patronus: physical tests, detection and response testing, and purple team exercises.
 - [Security consulting](https://redpatronus.com/services/security-consulting): Security consulting from Red Patronus: compliance gap assessments, security architecture review, policy development, and risk assessments against named frameworks.
 - [Cloud security](https://redpatronus.com/services/cloud-security): Cloud security assessments by Red Patronus for AWS, Azure, and Google Cloud: configuration review, IAM, containers, Kubernetes, and DevSecOps integration.
@@ -36,9 +35,9 @@ The website is available in English, Slovak, German, and French. Add ?lang=en, ?
 
 ## Pages
 
-- [Home](https://redpatronus.com/): Bratislava firm for penetration testing, red teaming, cloud security, and DORA consulting. Black Friday pentest offer: €1,000 excl. VAT, order by 12 December 2026.
+- [Home](https://redpatronus.com/): Bratislava firm for penetration testing, red teaming, cloud security, and DORA consulting.
 - [Services](https://redpatronus.com/services): Offensive and defensive security, AWS Azure and GCP cloud security, DORA compliance, IAM, SIEM, phishing simulation, and training from Red Patronus in Bratislava.
-- [Penetration Testing](https://redpatronus.com/services/penetration-testing): Web, network, mobile, and API penetration testing by Red Patronus. Black Friday offer: €1,000 excl. VAT for orders placed by 12 December 2026.
+- [Penetration Testing](https://redpatronus.com/services/penetration-testing): Web, network, mobile, and API penetration testing by Red Patronus, aligned with OWASP Top 10 and PTES, with a retest and proof of concept report.
 - [Red Team](https://redpatronus.com/services/red-team): Red team adversary simulation by Red Patronus: physical tests, detection and response testing, and purple team exercises.
 - [Security Consulting](https://redpatronus.com/services/security-consulting): Security consulting from Red Patronus: compliance gap assessments, security architecture review, policy development, and risk assessments against named frameworks.
 - [Cloud Security](https://redpatronus.com/services/cloud-security): Cloud security assessments by Red Patronus for AWS, Azure, and Google Cloud: configuration review, IAM, containers, Kubernetes, and DevSecOps integration.
